@@ -2,7 +2,7 @@
 /modules
 /zmk
 /build
-
+.vscode
 .zmk/
 .idea
 
