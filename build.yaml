@@ -22,11 +22,11 @@ include:
   - board: nice_nano//zmk
     shield: modelk
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: modelk_nice!nano
 
   - board: nice_nano//zmk
     shield: modelk
     snippet: zmk-usb-logging studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STU
     artifact-name: modelk_nice!nano_debug
