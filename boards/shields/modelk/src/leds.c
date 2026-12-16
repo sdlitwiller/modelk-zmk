@@ -86,14 +86,13 @@ static void update_hid_indicator_flags(void) {
 
 // Update Bluetooth connection status
 static void update_bluetooth_status(void) {
-	struct zmk_endpoint_instance active_endpoint = zmk_endpoints_selected();
+	struct zmk_endpoint_instance active_endpoint = zmk_endpoint_get_selected();
 	bool ble_is_selected = (active_endpoint.transport == ZMK_TRANSPORT_BLE);
 	bool ble_is_connected = false;
 
 	// Check if BLE is actually connected (not just selected)
 	if (ble_is_selected) {
 		// Check if the active BLE profile is connected
-		uint8_t active_profile = zmk_ble_active_profile_index();
 		ble_is_connected = zmk_ble_active_profile_is_connected();
 	}
 
