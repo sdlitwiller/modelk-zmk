@@ -6,12 +6,19 @@
 #define ____ &trans
 #define DEFAULT 0
 #define FUNC   1
+#define NUMPAD 2
 
 / {
 	behaviors {
 		studio_unlock: studio_unlock {
 			compatible = "zmk,behavior-studio-unlock";
 			#binding-cells = <0>;
+		};
+
+		ssk_numpad_toggle: ssk_numpad_toggle {
+			compatible = "zmk,behavior-macro";
+			#binding-cells = <0>;
+			bindings = <&kp KP_NUM>, <&tog NUMPAD>;
 		};
 	};
 
@@ -73,6 +80,29 @@
 			>;
 		};
 
+		numpad {
+			display-name = "SSK Numpad";
+			bindings = <
+				____ ____ ____ ____ ____ ____ ____ ____ ____ ____ ____ ____ ____
+				____ ____ ____ ____ ____ ____ ____ &kp KP_N7 &kp KP_N8 &kp KP_N9 ____ &kp KP_MINUS &kp KP_PLUS ____
+				____ ____ ____ ____ ____ ____ ____ ____ &kp KP_N4 &kp KP_N5 &kp KP_N6 ____ ____ ____ &kp KP_ENTER
+				____ ____ ____ ____ ____ ____ ____ &kp KP_N1 &kp KP_N2 &kp KP_N3 &kp KP_MULTIPLY ____ ____
+				____ ____ ____ ____ ____ ____ ____ ____ &kp KP_N0 ____ &kp KP_DOT &kp KP_DIVIDE ____
+				____              ____              ____              ____              ____
+
+				____ ____ ____
+				____ ____ ____
+				____
+				____ ____ ____
+
+				____ ____ ____ ____
+				____ ____ ____ ____
+				____ ____ ____
+				____ ____ ____ ____
+				____ ____
+			>;
+		};
+
 		// Reserved for ZMK Studio
 		extra1 {
 			status = "reserved";
@@ -108,6 +138,22 @@
 				____ ____ ____ ____
 				____ ____
 			>;
+		};
+	};
+
+	combos {
+		compatible = "zmk,combos";
+
+		numpad_toggle_left_shift {
+			timeout-ms = <50>;
+			key-positions = <54 73>;
+			bindings = <&ssk_numpad_toggle>;
+		};
+
+		numpad_toggle_right_shift {
+			timeout-ms = <50>;
+			key-positions = <66 73>;
+			bindings = <&ssk_numpad_toggle>;
 		};
 	};
 };
