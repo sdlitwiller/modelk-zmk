@@ -3,6 +3,27 @@
 #include <dt-bindings/zmk/ext_power.h>
 
 / {
+	keys {
+		compatible = "gpio-keys";
+		right_ctrl_wake_gpio: right-ctrl-wake-gpio {
+			gpios = <&gpio0 10 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>;
+		};
+	};
+
+	right_ctrl_wake: right-ctrl-wake {
+		compatible = "zmk,gpio-key-wakeup-trigger";
+		trigger = <&right_ctrl_wake_gpio>;
+		wakeup-source;
+		// Right Ctrl is at matrix row 1, column 0. Keep column 0 active while
+		// soft-off is armed so the key press asserts its row GPIO.
+		extra-gpios = <&gpio1 6 GPIO_ACTIVE_HIGH>;
+	};
+
+	soft_off_wakeup_sources {
+		compatible = "zmk,soft-off-wakeup-sources";
+		wakeup-sources = <&right_ctrl_wake>;
+	};
+
 	modelm_layout: modelm_layout {
 		compatible = "zmk,physical-layout";
 		display-name = "Model M SSK";
@@ -178,7 +199,7 @@
 	};
 
 	kscan0: kscan {
-		compatible = "zmk,kscan-gpio-matrix";
+		compatible = "modelk,kscan-gpio-matrix";
 		diode-direction = "col2row";
 		wakeup-source;
 

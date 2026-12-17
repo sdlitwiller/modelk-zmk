@@ -37,13 +37,13 @@
 				&kp TAB     &kp Q      &kp W      &kp E      &kp R      &kp T      &kp Y      &kp U      &kp I      &kp O      &kp P      &kp LBKT   &kp RBKT   &kp ENTER
 				&kp LALT    &kp A      &kp S      &kp D      &kp F      &kp G      &kp H      &kp J      &kp K      &kp L      &kp SEMI   &kp SQT    &kp BSLH
 				&kp LSHIFT  &kp LGUI   &kp Z      &kp X      &kp C      &kp V      &kp B      &kp N      &kp M      &kp COMMA  &kp DOT    &kp FSLH   &kp RSHIFT
-				&kp LCTRL              &kp LGUI              &kp SPACE             &kp RGUI             &kp RCTRL
+				&kp LCTRL              &kp LGUI              &kp SPACE             &kp RGUI             &kp RALT
 
 
 				&mo FUNC &to NAV &kp INS
 
 				&kp DEL &kp HOME &kp PG_UP
-				&kp RALT &kp END &kp PG_DN
+				&kp CLEAR &kp END &kp PG_DN
 
 				&kp UP
 				&kp LEFT &kp DOWN &kp RIGHT
@@ -114,7 +114,7 @@
 				____     ____     ____     ____     ____     ____     ____     &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 ____ ____ ____
 				// Fn + embedded keypad 0 (M) clears the currently selected BLE profile.
 				____     ____     ____     ____     ____     ____     ____     ____     &bt BT_CLR ____ ____ ____ ____
-				____              &kp LALT              ____              &kp RALT              ____
+				____              &kp LALT              ____              &kp RALT              &soft_off
 
 				____ ____ ____
 
