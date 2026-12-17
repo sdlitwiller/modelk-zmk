@@ -38,7 +38,7 @@
 				&kp LCTRL              &kp LGUI              &kp SPACE             &kp RGUI             &kp RCTRL
 
 
-				&kp PSCRN &kp SLCK &mo FUNC
+				____ &kp SLCK &mo FUNC
 
 				&kp INS &kp HOME &kp PG_UP
 				&kp DEL &kp END &kp PG_DN
@@ -64,7 +64,7 @@
 				____     ____     ____     ____     ____     ____     ____     ____     ____     ____     ____    ____    ____
 				____              &kp LALT              ____              &kp RALT              ____
 
-				&studio_unlock ____ ____
+				____ &studio_unlock ____
 
 				____ ____ ____
 				&bootloader ____ ____

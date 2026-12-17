@@ -93,7 +93,6 @@
 			, <&key_physical_attrs 125 100 1000  550       0     0     0> // RCtrl
 
 				// Middle column
-				, <&key_physical_attrs 100 100 1650    0       0     0     0> // Print Screen
 				, <&key_physical_attrs 100 100 1750    0       0     0     0> // Scroll Lock
 				, <&key_physical_attrs 100 100 1850    0       0     0     0> // Pause Break
 
@@ -127,7 +126,7 @@
 				67 68 69 70 71
 
 				// Middle column
-				72 73 74
+				73 74
 
 				// Navigation cluster
 				75 76 77 78 79 80
