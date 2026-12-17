@@ -7,6 +7,9 @@ OVERLAYS
 Scroll Lock          Toggle navigation overlay
 Shift + Scroll Lock  Toggle numpad overlay
 
+USB OUTPUT
+Fn + Esc   Prefer USB; BLE fallback
+
 POWER
 Fn + Right Alt   Soft-off
 Right Alt        Alt while on; wakes from soft-off
