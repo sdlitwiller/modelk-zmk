@@ -73,17 +73,18 @@
 
 			// Bottom row
 			, <&key_physical_attrs 125 100    0  450       0     0     0> // LShift
-			, <&key_physical_attrs 100 100  125  450       0     0     0> // Z
-			, <&key_physical_attrs 100 100  225  450       0     0     0> // X
-			, <&key_physical_attrs 100 100  325  450       0     0     0> // C
-			, <&key_physical_attrs 100 100  425  450       0     0     0> // V
-			, <&key_physical_attrs 100 100  525  450       0     0     0> // B
-			, <&key_physical_attrs 100 100  625  450       0     0     0> // N
-			, <&key_physical_attrs 100 100  725  450       0     0     0> // M
-			, <&key_physical_attrs 100 100  825  450       0     0     0> // ,
-			, <&key_physical_attrs 100 100  925  450       0     0     0> // .
-			, <&key_physical_attrs 100 100 1025  450       0     0     0> // /
-			, <&key_physical_attrs 275 100 1125  450       0     0     0> // RShift
+			, <&key_physical_attrs 125 100  125  450       0     0     0> // LCommand
+			, <&key_physical_attrs 100 100  250  450       0     0     0> // Z
+			, <&key_physical_attrs 100 100  350  450       0     0     0> // X
+			, <&key_physical_attrs 100 100  450  450       0     0     0> // C
+			, <&key_physical_attrs 100 100  550  450       0     0     0> // V
+			, <&key_physical_attrs 100 100  650  450       0     0     0> // B
+			, <&key_physical_attrs 100 100  750  450       0     0     0> // N
+			, <&key_physical_attrs 100 100  850  450       0     0     0> // M
+			, <&key_physical_attrs 100 100  950  450       0     0     0> // ,
+			, <&key_physical_attrs 100 100 1050  450       0     0     0> // .
+			, <&key_physical_attrs 100 100 1150  450       0     0     0> // /
+			, <&key_physical_attrs 275 100 1250  450       0     0     0> // RShift
 
 				// Bottom row modifiers
 				, <&key_physical_attrs 125 100    0  550       0     0     0> // LCtrl
@@ -119,20 +120,15 @@
 		modelm_layout {
 			physical-layout = <&modelm_layout>;
 			positions = <
+				// One-to-one with the 85 visible physical keys above.
 				0 1 2 3 4 5 6 7 8 9 10 11 12
 				13 14 15 16 17 18 19 20 21 22 23 24 25 26
 				27 28 29 30 31 32 33 34 35 36 37 38 39 40
 				41 42 43 44 45 46 47 48 49 50 51 52 53
-				54 56 57 58 59 60 61 62 63 64 65 66
+				54 55 56 57 58 59 60 61 62 63 64 65 66
 				67 68 69 70 71
-
-				// Top-right cluster
 				72 73 74
-
-				// Navigation cluster
 				75 76 77 78 79 80
-
-				// Arrow keys
 				81 82 83 84
 			>;
 		};
