@@ -62,7 +62,7 @@
 				____ ____ ____
 
 				____ ____ ____
-				____ &bootloader ____
+				____ ____ ____
 
 				____
 				____ ____ ____
@@ -173,6 +173,12 @@
 			timeout-ms = <50>;
 			key-positions = <74 64>;
 			bindings = <&bt BT_CLR>;
+		};
+
+		bootloader_numpad_end {
+			timeout-ms = <50>;
+			key-positions = <74 62>;
+			bindings = <&bootloader>;
 		};
 	};
 };
