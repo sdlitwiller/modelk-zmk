@@ -187,6 +187,8 @@ static void kscan_matrix_irq_callback_handler(const struct device *port, struct 
         CONTAINER_OF(cb, struct kscan_matrix_irq_callback, callback);
     struct kscan_matrix_data *data = irq_data->dev->data;
 
+    LOG_INF("ModelK matrix GPIO interrupt on pin mask 0x%x", pin);
+
     // Stop a level-triggered row interrupt immediately, but do not access the
     // SPI-backed column GPIOs from interrupt context.
     kscan_matrix_interrupt_configure(data->dev, GPIO_INT_DISABLE);
@@ -448,6 +450,7 @@ static int kscan_matrix_disconnect_outputs(const struct device *dev) {
 #endif // IS_ENABLED(CONFIG_PM_DEVICE)
 
 static void kscan_matrix_setup_pins(const struct device *dev) {
+    LOG_INF("ModelK matrix configuring GPIOs");
     kscan_matrix_init_inputs(dev);
     kscan_matrix_init_outputs(dev);
     kscan_matrix_set_all_outputs(dev, 0);
@@ -455,6 +458,8 @@ static void kscan_matrix_setup_pins(const struct device *dev) {
 
 static int kscan_matrix_init(const struct device *dev) {
     struct kscan_matrix_data *data = dev->data;
+
+    LOG_INF("ModelK matrix scanner init (%s)", USE_POLLING ? "polling" : "interrupt");
 
     data->dev = dev;
 
@@ -480,6 +485,7 @@ static int kscan_matrix_init(const struct device *dev) {
 #if IS_ENABLED(CONFIG_PM_DEVICE)
 
 static int kscan_matrix_pm_action(const struct device *dev, enum pm_device_action action) {
+    LOG_INF("ModelK matrix PM action %d", action);
     switch (action) {
     case PM_DEVICE_ACTION_SUSPEND:
         kscan_matrix_disconnect_inputs(dev);
