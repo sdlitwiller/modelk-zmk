@@ -417,38 +417,6 @@ static int kscan_matrix_init_outputs(const struct device *dev) {
     return 0;
 }
 
-#if IS_ENABLED(CONFIG_PM_DEVICE)
-
-static int kscan_matrix_disconnect_inputs(const struct device *dev) {
-    const struct kscan_matrix_data *data = dev->data;
-
-    for (int i = 0; i < data->inputs.len; i++) {
-        const struct gpio_dt_spec *gpio = &data->inputs.gpios[i].spec;
-        int err = gpio_pin_configure_dt(gpio, GPIO_DISCONNECTED);
-        if (err) {
-            return err;
-        }
-    }
-
-    return 0;
-}
-
-static int kscan_matrix_disconnect_outputs(const struct device *dev) {
-    const struct kscan_matrix_config *config = dev->config;
-
-    for (int i = 0; i < config->outputs.len; i++) {
-        const struct gpio_dt_spec *gpio = &config->outputs.gpios[i].spec;
-        int err = gpio_pin_configure_dt(gpio, GPIO_DISCONNECTED);
-        if (err) {
-            return err;
-        }
-    }
-
-    return 0;
-}
-
-#endif // IS_ENABLED(CONFIG_PM_DEVICE)
-
 static void kscan_matrix_setup_pins(const struct device *dev) {
     LOG_INF("ModelK matrix configuring GPIOs");
     kscan_matrix_init_inputs(dev);
@@ -488,10 +456,16 @@ static int kscan_matrix_pm_action(const struct device *dev, enum pm_device_actio
     LOG_INF("ModelK matrix PM action %d", action);
     switch (action) {
     case PM_DEVICE_ACTION_SUSPEND:
-        kscan_matrix_disconnect_inputs(dev);
-        kscan_matrix_disconnect_outputs(dev);
-
-        return kscan_matrix_disable(dev);
+        // The matrix columns include SPI-backed GPIO expanders. ZMK may
+        // suspend those expanders before suspending kscan, so don't configure
+        // or drive any outputs here. Keep their current levels for the
+        // soft-off wake trigger, and only stop direct row interrupts/work.
+        k_work_cancel_delayable(&((struct kscan_matrix_data *)dev->data)->work);
+#if USE_INTERRUPTS
+        return kscan_matrix_interrupt_configure(dev, GPIO_INT_DISABLE);
+#else
+        return 0;
+#endif
     case PM_DEVICE_ACTION_RESUME:
         kscan_matrix_setup_pins(dev);
         return kscan_matrix_enable(dev);
