@@ -87,9 +87,9 @@
 
 				// Bottom row modifiers
 				, <&key_physical_attrs 125 100    0  550       0     0     0> // LCtrl
-			, <&key_physical_attrs 125 100  125  550       0     0     0> // LAlt
+				, <&key_physical_attrs 125 100  125  550       0     0     0> // LCommand
 			, <&key_physical_attrs 625 100  250  550       0     0     0> // Space
-			, <&key_physical_attrs 125 100  875  550       0     0     0> // RAlt
+				, <&key_physical_attrs 125 100  875  550       0     0     0> // RCommand
 			, <&key_physical_attrs 125 100 1000  550       0     0     0> // RCtrl
 
 				// Middle column
