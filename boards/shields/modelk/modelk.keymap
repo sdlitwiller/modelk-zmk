@@ -10,11 +10,6 @@
 
 / {
 	behaviors {
-		studio_unlock: studio_unlock {
-			compatible = "zmk,behavior-studio-unlock";
-			#binding-cells = <0>;
-		};
-
 		ssk_numpad_toggle: ssk_numpad_toggle {
 			compatible = "zmk,behavior-macro";
 			#binding-cells = <0>;
@@ -64,7 +59,7 @@
 				____     ____     ____     ____     ____     ____     ____     ____     ____     ____     ____    ____    ____
 				____              &kp LALT              ____              &kp RALT              ____
 
-				____ &studio_unlock ____
+				____ ____ ____
 
 				____ ____ ____
 				&bootloader ____ ____
