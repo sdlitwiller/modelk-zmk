@@ -33,7 +33,7 @@
 				&kp LCTRL              &kp LGUI              &kp SPACE             &kp RGUI             &kp RCTRL
 
 
-				____ &kp SLCK &mo FUNC
+				&mo FUNC &kp KP_NUM &kp INS
 
 				&kp INS &kp HOME &kp PG_UP
 				&kp DEL &kp END &kp PG_DN
@@ -153,31 +153,31 @@
 
 		bt_profile_0 {
 			timeout-ms = <50>;
-			key-positions = <74 48>;
+			key-positions = <72 48>;
 			bindings = <&bt BT_SEL 0>;
 		};
 
 		bt_profile_1 {
 			timeout-ms = <50>;
-			key-positions = <74 49>;
+			key-positions = <72 49>;
 			bindings = <&bt BT_SEL 1>;
 		};
 
 		bt_profile_2 {
 			timeout-ms = <50>;
-			key-positions = <74 50>;
+			key-positions = <72 50>;
 			bindings = <&bt BT_SEL 2>;
 		};
 
 		bt_clear_numpad_delete {
 			timeout-ms = <50>;
-			key-positions = <74 64>;
+			key-positions = <72 64>;
 			bindings = <&bt BT_CLR>;
 		};
 
 		bootloader_numpad_end {
 			timeout-ms = <50>;
-			key-positions = <74 62>;
+			key-positions = <72 62>;
 			bindings = <&bootloader>;
 		};
 	};

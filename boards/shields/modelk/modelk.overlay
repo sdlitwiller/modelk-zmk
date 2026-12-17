@@ -92,9 +92,10 @@
 				, <&key_physical_attrs 125 100  875  550       0     0     0> // RCommand
 			, <&key_physical_attrs 125 100 1000  550       0     0     0> // RCtrl
 
-				// Middle column
-				, <&key_physical_attrs 100 100 1750    0       0     0     0> // Scroll Lock
-				, <&key_physical_attrs 100 100 1850    0       0     0     0> // Pause Break
+				// Top-right cluster: Function, Num Lock, Insert
+				, <&key_physical_attrs 100 100 1650    0       0     0     0> // Function
+				, <&key_physical_attrs 100 100 1750    0       0     0     0> // Num Lock
+				, <&key_physical_attrs 100 100 1850    0       0     0     0> // Insert
 
 				// Navigation cluster
 				, <&key_physical_attrs 100 100 1650  150       0     0     0> // Insert
@@ -125,8 +126,8 @@
 				54 56 57 58 59 60 61 62 63 64 65 66
 				67 68 69 70 71
 
-				// Middle column
-				73 74
+				// Top-right cluster
+				72 73 74
 
 				// Navigation cluster
 				75 76 77 78 79 80
