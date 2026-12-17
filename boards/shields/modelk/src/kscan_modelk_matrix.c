@@ -189,7 +189,7 @@ static void kscan_matrix_irq_callback_handler(const struct device *port, struct 
 
     LOG_INF("ModelK matrix GPIO interrupt on pin mask 0x%x", pin);
 
-    // Stop a level-triggered row interrupt immediately, but do not access the
+    // Stop the row interrupt immediately, but do not access the
     // SPI-backed column GPIOs from interrupt context.
     kscan_matrix_interrupt_configure(data->dev, GPIO_INT_DISABLE);
     data->scan_time = k_uptime_get();
