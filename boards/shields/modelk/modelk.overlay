@@ -57,7 +57,7 @@
 			, <&key_physical_attrs 150 100 1350  250       0     0     0> // Enter (part 1)
 
 			// Home row
-			, <&key_physical_attrs 175 100    0  350       0     0     0> // Caps Lock
+			, <&key_physical_attrs 175 100    0  350       0     0     0> // Option (Caps Lock position)
 			, <&key_physical_attrs 100 100  175  350       0     0     0> // A
 			, <&key_physical_attrs 100 100  275  350       0     0     0> // S
 			, <&key_physical_attrs 100 100  375  350       0     0     0> // D
