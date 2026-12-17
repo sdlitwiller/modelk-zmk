@@ -5,7 +5,7 @@
 / {
 	modelm_layout: modelm_layout {
 		compatible = "zmk,physical-layout";
-		display-name = "Model M 101";
+		display-name = "Model M SSK 84-key";
 		transform = <&default_transform>;
 		kscan = <&kscan0>;
 		keys  //                     w   h    x    y     rot    rx    ry
@@ -73,25 +73,24 @@
 
 			// Bottom row
 			, <&key_physical_attrs 125 100    0  450       0     0     0> // LShift
-			, <&key_physical_attrs 100 100  125  450       0     0     0> // GUI
-			, <&key_physical_attrs 100 100  225  450       0     0     0> // Z
-			, <&key_physical_attrs 100 100  325  450       0     0     0> // X
-			, <&key_physical_attrs 100 100  425  450       0     0     0> // C
-			, <&key_physical_attrs 100 100  525  450       0     0     0> // V
-			, <&key_physical_attrs 100 100  625  450       0     0     0> // B
-			, <&key_physical_attrs 100 100  725  450       0     0     0> // N
-			, <&key_physical_attrs 100 100  825  450       0     0     0> // M
-			, <&key_physical_attrs 100 100  925  450       0     0     0> // ,
-				, <&key_physical_attrs 100 100 1025  450       0     0     0> // .
-				, <&key_physical_attrs 100 100 1125  450       0     0     0> // /
-				, <&key_physical_attrs 275 100 1225  450       0     0     0> // RShift
+			, <&key_physical_attrs 100 100  125  450       0     0     0> // Z
+			, <&key_physical_attrs 100 100  225  450       0     0     0> // X
+			, <&key_physical_attrs 100 100  325  450       0     0     0> // C
+			, <&key_physical_attrs 100 100  425  450       0     0     0> // V
+			, <&key_physical_attrs 100 100  525  450       0     0     0> // B
+			, <&key_physical_attrs 100 100  625  450       0     0     0> // N
+			, <&key_physical_attrs 100 100  725  450       0     0     0> // M
+			, <&key_physical_attrs 100 100  825  450       0     0     0> // ,
+			, <&key_physical_attrs 100 100  925  450       0     0     0> // .
+			, <&key_physical_attrs 100 100 1025  450       0     0     0> // /
+			, <&key_physical_attrs 275 100 1125  450       0     0     0> // RShift
 
 				// Bottom row modifiers
 				, <&key_physical_attrs 125 100    0  550       0     0     0> // LCtrl
-				, <&key_physical_attrs 125 100  250  550       0     0     0> // LAlt
-				, <&key_physical_attrs 625 100  375  550       0     0     0> // Space
-				, <&key_physical_attrs 125 100 1000  550       0     0     0> // RAlt/Fn
-				, <&key_physical_attrs 125 100 1250  550       0     0     0> // RCtrl
+			, <&key_physical_attrs 125 100  125  550       0     0     0> // LAlt
+			, <&key_physical_attrs 625 100  250  550       0     0     0> // Space
+			, <&key_physical_attrs 125 100  875  550       0     0     0> // RAlt
+			, <&key_physical_attrs 125 100 1000  550       0     0     0> // RCtrl
 
 				// Middle column
 				, <&key_physical_attrs 100 100 1650    0       0     0     0> // Print Screen
@@ -111,25 +110,6 @@
 				, <&key_physical_attrs 100 100 1650  550       0     0     0> // Left Arrow
 				, <&key_physical_attrs 100 100 1750  550       0     0     0> // Down Arrow
 				, <&key_physical_attrs 100 100 1850  550       0     0     0> // Right Arrow
-
-				// Numpad
-				, <&key_physical_attrs 100 100 2000  150       0     0     0> // Num Lock
-				, <&key_physical_attrs 100 100 2100  150       0     0     0> // KP /
-				, <&key_physical_attrs 100 100 2200  150       0     0     0> // KP *
-				, <&key_physical_attrs 100 100 2300  150       0     0     0> // KP -
-				, <&key_physical_attrs 100 100 2000  250       0     0     0> // KP 7
-				, <&key_physical_attrs 100 100 2100  250       0     0     0> // KP 8
-				, <&key_physical_attrs 100 100 2200  250       0     0     0> // KP 9
-				, <&key_physical_attrs 100 200 2300  250       0     0     0> // KP +
-				, <&key_physical_attrs 100 100 2000  350       0     0     0> // KP 4
-				, <&key_physical_attrs 100 100 2100  350       0     0     0> // KP 5
-				, <&key_physical_attrs 100 100 2200  350       0     0     0> // KP 6
-				, <&key_physical_attrs 100 100 2000  450       0     0     0> // KP 1
-				, <&key_physical_attrs 100 100 2100  450       0     0     0> // KP 2
-				, <&key_physical_attrs 100 100 2200  450       0     0     0> // KP 3
-				, <&key_physical_attrs 100 200 2300  450       0     0     0> // KP Enter
-				, <&key_physical_attrs 200 100 2000  550       0     0     0> // KP 0
-				, <&key_physical_attrs 100 100 2200  550       0     0     0> // KP .
 				;
 	};
 
@@ -143,7 +123,7 @@
 				13 14 15 16 17 18 19 20 21 22 23 24 25 26
 				27 28 29 30 31 32 33 34 35 36 37 38 39 40
 				41 42 43 44 45 46 47 48 49 50 51 52 53
-				54 55 56 57 58 59 60 61 62 63 64 65 66
+				54 56 57 58 59 60 61 62 63 64 65 66
 				67 68 69 70 71
 
 				// Middle column
@@ -154,13 +134,6 @@
 
 				// Arrow keys
 				81 82 83 84
-
-				// Numpad
-				85 86 87 88
-				89 90 91 92
-				93 94 95
-				96 97 98 99
-				100 101
 			>;
 		};
 	};
