@@ -1,0 +1,12 @@
+BLUETOOTH PROFILES
+Fn + J / K / L   Select profile 1 / 2 / 3
+Fn + U / I / O   Select profile 4 / 5 / 6
+Fn + M           Clear current profile
+
+OVERLAYS
+Scroll Lock          Toggle navigation overlay
+Shift + Scroll Lock  Toggle numpad overlay
+
+POWER
+Fn + Right Alt   Soft-off
+Right Alt        Alt while on; wakes from soft-off
