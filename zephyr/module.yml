@@ -1,4 +1,5 @@
 name: zmk-keyboard-modelk
 build:
+  kconfig: Kconfig
   settings:
     board_root: .
