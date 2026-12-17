@@ -62,7 +62,7 @@
 				____ ____ ____
 
 				____ ____ ____
-				&bt BT_CLR &bootloader ____
+				____ &bootloader ____
 
 				____
 				____ ____ ____
@@ -167,6 +167,12 @@
 			timeout-ms = <50>;
 			key-positions = <74 50>;
 			bindings = <&bt BT_SEL 2>;
+		};
+
+		bt_clear_numpad_delete {
+			timeout-ms = <50>;
+			key-positions = <74 64>;
+			bindings = <&bt BT_CLR>;
 		};
 	};
 };
