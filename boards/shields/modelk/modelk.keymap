@@ -33,7 +33,7 @@
 				&kp LCTRL              &kp LGUI              &kp SPACE             &kp RGUI             &kp RCTRL
 
 
-				&mo FUNC &kp KP_NUM &kp INS
+				&mo FUNC &kp SLCK &kp INS
 
 				&kp INS &kp HOME &kp PG_UP
 				&kp DEL &kp END &kp PG_DN
