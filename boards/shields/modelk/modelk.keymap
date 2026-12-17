@@ -42,8 +42,8 @@
 
 				&mo FUNC &to NAV &kp INS
 
-				&kp INS &kp HOME &kp PG_UP
-				&kp DEL &kp END &kp PG_DN
+				&kp DEL &kp HOME &kp PG_UP
+				&kp RALT &kp END &kp PG_DN
 
 				&kp UP
 				&kp LEFT &kp DOWN &kp RIGHT

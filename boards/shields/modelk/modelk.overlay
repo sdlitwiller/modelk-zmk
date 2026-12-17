@@ -98,10 +98,10 @@
 				, <&key_physical_attrs 100 100 1850    0       0     0     0> // Insert
 
 				// Navigation cluster
-				, <&key_physical_attrs 100 100 1650  150       0     0     0> // Insert
+				, <&key_physical_attrs 100 100 1650  150       0     0     0> // Delete
 				, <&key_physical_attrs 100 100 1750  150       0     0     0> // Home
 				, <&key_physical_attrs 100 100 1850  150       0     0     0> // Page Up
-				, <&key_physical_attrs 100 100 1650  250       0     0     0> // Delete
+				, <&key_physical_attrs 100 100 1650  250       0     0     0> // Right Alt / Option
 				, <&key_physical_attrs 100 100 1750  250       0     0     0> // End
 				, <&key_physical_attrs 100 100 1850  250       0     0     0> // Page Down
 
