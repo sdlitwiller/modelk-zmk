@@ -6,7 +6,8 @@
 	keys {
 		compatible = "gpio-keys";
 		right_alt_wake_gpio: right-alt-wake-gpio {
-			gpios = <&gpio0 29 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>;
+			// Matrix-transform row 1 is the second row-gpios entry (GPIO0.10).
+			gpios = <&gpio0 10 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>;
 		};
 	};
 
