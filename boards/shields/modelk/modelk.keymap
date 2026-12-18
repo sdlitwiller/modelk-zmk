@@ -107,7 +107,7 @@
 		function {
 			display-name = "Function";
 			bindings = <
-				&out OUT_USB &kp C_BRI_DN &kp C_BRI_UP &kp LC(UP) &kp LG(SPACE) ____ ____ &kp C_PREV &kp C_PP &kp C_NEXT &kp C_MUTE &kp C_VOL_DN &kp C_VOL_UP
+				&out OUT_TOG &kp C_BRI_DN &kp C_BRI_UP &kp LC(UP) &kp LG(SPACE) ____ ____ &kp C_PREV &kp C_PP &kp C_NEXT &kp C_MUTE &kp C_VOL_DN &kp C_VOL_UP
 				____     ____     ____     ____     ____     ____     ____     ____     ____     ____     ____    ____    ____    ____
 				// Fn + U/I/O selects BLE profiles 4/5/6.
 				____     ____     ____     ____     ____     ____     ____     &bt BT_SEL 3 &bt BT_SEL 4 &bt BT_SEL 5 ____ ____ ____ ____

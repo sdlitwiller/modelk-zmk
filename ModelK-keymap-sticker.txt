@@ -8,7 +8,7 @@ Scroll Lock          Toggle navigation overlay
 Shift + Scroll Lock  Toggle numpad overlay
 
 USB OUTPUT
-Fn + Esc   Prefer USB; BLE fallback
+Fn + Esc   Toggle USB / Bluetooth output
 
 POWER
 Fn + Right Alt   Soft-off
